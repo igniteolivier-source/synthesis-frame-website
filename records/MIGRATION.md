@@ -47,3 +47,46 @@ The existing ivory/teal responsive design and public copy are retained. SYNTHESI
 ## Recovery limitation
 
 A dedicated website-only GitHub source repository is appropriate independent source backup. The original full ZIP should additionally be archived privately in Drive with its recorded size and SHA-256. Neither public hosting nor an unverified upload alone fulfils that archive requirement.
+
+## 29 December 2026 — packaging diagnosis and interim live URL
+
+### Host packaging failure (Lamdera `synthesis-frame.sjalq.app`)
+
+Reproduced under owner `synthesisframe@gmail.com` with project-scoped deploy key (`scripts/deploy-website.sh`).
+
+| Probe | Result |
+| --- | --- |
+| Auth / project registration | OK |
+| Production Elm compile + config | OK |
+| esbuild of `frontend.js` | Succeeds (~183–200 kB, "Done in 29–45ms") |
+| Host packaging gate | **Fails** with "package the Frontend JS" despite successful esbuild output |
+
+Probes that still failed at the same gate:
+
+- Restored `elm-pkg-js-includes.js` + starter port JS
+- Minimal `Website.view` (no brochure markup)
+- No `elm-pkg-js` surface + slim no-ports `Frontend.elm`
+- Tiny `public/` (no webp assets)
+- Branch preview and `main` first deploy
+
+Conclusion: **host-side packaging false failure** on first deploy for this app. Not fixed by app content. `https://synthesis-frame.sjalq.app/` remains the Lamdera first-deploy placeholder (version 0). Manus URL unchanged: `https://synthframe-yjaxu4tj.manus.space/`.
+
+Failed run examples: `2026-12-29T09-44-18-035Z` (e37e827), `2026-12-29T09-52-24-456Z` (39f8852), `2026-12-29T09-53-32-632Z` (tiny public).
+
+### Interim owned live brochure (static)
+
+Because the brochure is static HTML/CSS/assets, an owned interim URL is published via PortLink (static path, no process):
+
+- **Live:** https://links.sjalq.app/t/D5lMSBjThbA2/
+- **Source dir:** `public-live/` (relative asset paths for `/t/{slug}/` hosting)
+- Editable source remains `website/`; rebuild with `python3 scripts/node/build-website.py` then refresh `public-live/` from `public/site.html` + assets (rewrite root-absolute asset hrefs to relative).
+- PortLink slot freed by revoking obsolete "16 Dec SOD prep" link only.
+- Verified 2026-12-29: HTML 200, `styles.css` 200, six webp assets reachable, no Manus scripts/forms.
+
+### Public Frontend simplification retained
+
+`src/Frontend.elm` is brochure-only (Website.view, native navigation, no ports/subscriptions/backend messages). Starter port JS removed from the active tree; reference copy remains under `records/starter-reference/`.
+
+### Still required for canonical `synthesis-frame.sjalq.app`
+
+Platform/host fix or support for the packaging gate (esbuild success treated as failure). After host fix: `bash scripts/deploy-website.sh` from main, then verify root + assets + desktop/mobile; keep PortLink as fallback until confirmed.
