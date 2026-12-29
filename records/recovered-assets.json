@@ -1,0 +1,38 @@
+[
+  {
+    "source_url": "https://synthframe-yjaxu4tj.manus.space/manus-storage/async-images/6UIF30crZ8prUpz8gLKODn/image-1.webp",
+    "local_path": "website/assets/evidence-frame.webp",
+    "bytes": 245156,
+    "sha256": "4b517045b80cf63694244d9b5e47413b7a6ee5ca185f83db22acafe4aed67b4b"
+  },
+  {
+    "source_url": "https://synthframe-yjaxu4tj.manus.space/manus-storage/async-images/6UIF30crZ8prUpz8gLKODn/image-3.webp",
+    "local_path": "website/assets/evidence-fragments.webp",
+    "bytes": 246356,
+    "sha256": "12f2fcf68b016ddee66fb0b412d18e25a6e5909f07040b2b38e200d5dde1c87e"
+  },
+  {
+    "source_url": "https://synthframe-yjaxu4tj.manus.space/manus-storage/async-images/6UIF30crZ8prUpz8gLKODn/image-4.webp",
+    "local_path": "website/assets/four-step-method.webp",
+    "bytes": 226730,
+    "sha256": "8fc78c5f4a1af8e2a509e214bf183ce60a6f851e9820ccd8c7ddc9ff171ccc3f"
+  },
+  {
+    "source_url": "https://synthframe-yjaxu4tj.manus.space/manus-storage/async-images/6UIF30crZ8prUpz8gLKODn/image-5.webp",
+    "local_path": "website/assets/bounded-pathway.webp",
+    "bytes": 85774,
+    "sha256": "12dc601789e9cbeeccc3575ff0c4be6f6410961c276677c99d84e08018125d91"
+  },
+  {
+    "source_url": "https://synthframe-yjaxu4tj.manus.space/manus-storage/async-images/fysIihIuPfA1etRb5tKcxU/image-1.webp",
+    "local_path": "website/assets/human-review.webp",
+    "bytes": 225746,
+    "sha256": "775bf7a7238d26964eaac9fe4991e60d7a1eec6f815f9bba2740cf50388a479f"
+  },
+  {
+    "source_url": "https://synthframe-yjaxu4tj.manus.space/manus-storage/async-images/fysIihIuPfA1etRb5tKcxU/image-2.webp",
+    "local_path": "website/assets/contact-frame.webp",
+    "bytes": 205402,
+    "sha256": "944d040362ae26ba8afd6f7fbd2044aaa538f6cee94a07820b601d2c18efb4a8"
+  }
+]

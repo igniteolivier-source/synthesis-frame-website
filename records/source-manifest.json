@@ -1,0 +1,91 @@
+{
+  "received_filename": "up-1798531174724-1798534650243-1-548288.zip",
+  "description": "User-provided Manus editable website source export, prepared 2026-12-29",
+  "sha256": "8029c28d79f3b0643a3f1f408341b1b53662a7050b5ed7c37cc1d43c5bfa29b0",
+  "bytes": 8578439,
+  "entries": 19,
+  "manus_url": "https://synthframe-yjaxu4tj.manus.space/",
+  "zip_preserved": "Original remains in authenticated session upload; independent private Drive archive not yet confirmed.",
+  "files": [
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/SFAI_Carrd_Copy_v1_0_2026-10-22.md",
+      "bytes": 5354,
+      "sha256": "1561eea2046073d9e1eb3a1fbc27149f6385c404aaf33e6cc253d5281ccbb154"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/SFAI_Public_Positioning_Carrd_Copy_and_Manus_Site_Plan_2026-10-22.md",
+      "bytes": 13143,
+      "sha256": "7d5e341e10c2bdbb3f3170a877b5df116a2634f336c33296e077a497f6350683"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/SFAI_SynthesisFrame_Slide_Copy_v1_0_2026-10-22.md",
+      "bytes": 3188,
+      "sha256": "0473d6a0958e67d3ba93ffbfacc91c78f3cc5fcea6240e7f4d5a7fa491d98279"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/TODO.md",
+      "bytes": 4675,
+      "sha256": "5eaf8b353173c86ee175ba0b32ac89de016cb00909a212d3045a23f4505cd94c"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/app.config.ts",
+      "bytes": 133,
+      "sha256": "b3f714bdeca216eb69d5cf19d11fc26bdfdcc2d03d5fe5469419a20659da55ff"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/public/favicon.svg",
+      "bytes": 261,
+      "sha256": "3ee7c28e473935fb44d6a3409c092ef47633214ec2746c6d22b7fc2565d126bb"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/public/index.html",
+      "bytes": 16021,
+      "sha256": "6bb8f8e7acf0504ec1b426b9a1b528f62601363df7980649c0309bde56d1077a"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/public/manus-routes.json",
+      "bytes": 72,
+      "sha256": "0b029b4766cbe898530027b898e52ada6c45a581e7a36bdf47e8e2a8fd41eb3a"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/public/styles.css",
+      "bytes": 17956,
+      "sha256": "d74abcf2582cca6b2dd94c85fd1cacccd97ca005bb481937e5d29d7773fa628a"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/slide-assets/SFAI_01_Cover.png",
+      "bytes": 1386618,
+      "sha256": "097b1772acc4bb3da6906c86bfa69249eacc1d8e5591653f57661b9fe0609aa3"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/slide-assets/SFAI_02_Evidence_Fragmentation.png",
+      "bytes": 1817448,
+      "sha256": "321e6502999bc8a14fc49658d710e06457e3d903d1e90880ee95caa7885f4bf7"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/slide-assets/SFAI_03_Four_Step_Method.png",
+      "bytes": 1683075,
+      "sha256": "8ba602c75defb2be36dfa69fe9a7d773e0348e683dd5b45af23a5b89194f806b"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/slide-assets/SFAI_04_Service_Pathway.png",
+      "bytes": 587877,
+      "sha256": "dbea01318536403091f5368507f9efc2309500efc3c3ab4f8cf4ae1e8085a848"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/slide-assets/SFAI_05_Human_AI_Governance.png",
+      "bytes": 1607778,
+      "sha256": "97ed6e504ccb710475d03dc7e9e55447582afdcfb6fbdca5b5c754647854a83d"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/slide-assets/SFAI_06_CTA_Frame.png",
+      "bytes": 1489818,
+      "sha256": "8c0a8e23d68817e3c662ce1e49bedb6a80a618a48acadb10eceecd01b94e2d55"
+    },
+    {
+      "path": "SFAI_SynthesisFrame_Website_Source_Export/README_START_HERE.md",
+      "bytes": 1804,
+      "sha256": "ba247c75cd87d47757dea772ce62a56ee2fbf5a9fe573321c2211b252df52cc6"
+    }
+  ]
+}

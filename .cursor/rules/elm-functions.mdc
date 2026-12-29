@@ -1,0 +1,346 @@
+---
+description: This file contains all the existing functions in the project. It is included so that you can find code faster and aren't tempted to reinvent wheels. Always consult the src/Types.elm file to see the structure of the app.
+globs: ["**/*.elm"]
+alwaysApply: true
+---
+
+# Elm Functions Reference
+
+## src/AsyncRPC.elm
+### AsyncRPC
+29 handleTaskChain sessionId model _ _ config
+55 handleTaskResult token encoder result
+71 handleTimeResult token result
+82 handlePollingResult _ model _ json
+
+## src/Auth/EmailPasswordAuth.elm
+### Auth.EmailPasswordAuth
+17 handleLogin browserCookie connectionId rawEmail password model
+50 handleSignup browserCookie connectionId rawEmail password maybeName model
+80 completeSignup browserCookie connectionId email maybeName salt hash model
+102 minimumPasswordLength
+107 normalizeEmail
+112 isPlausibleEmail email
+122 emailIsTaken email model
+127 sendError connectionId message
+132 sendToClient connectionId
+
+## src/Auth/PasswordHash.elm
+### Auth.PasswordHash
+26 hashPassword salt password
+38 verifyPassword plainPassword hashedPassword
+
+## src/Backend.elm
+### Backend
+30 app
+41 subscriptions _
+46 init
+72 update msg model
+131 updateFromFrontend sessionId clientId msg model
+232 updateFromFrontendCheckingRights sessionId clientId msg model
+245 getUserFromCookie browserCookie model
+251 userToFrontend user
+260 handleEmailPasswordAuth browserCookie connectionId authMsg model
+
+## src/Components/AuthControls.elm
+### Components.AuthControls
+35 view config
+54 profileDropdown config
+152 loginButton config
+196 getInitials userInfo
+
+## src/Components/Button.elm
+### Components.Button
+33 view config label
+110 primary colors onClick label
+122 secondary colors onClick label
+134 danger colors onClick label
+146 success colors onClick label
+158 loading colors label
+
+## src/Components/Card.elm
+### Components.Card
+17 view config children
+53 getPaddingClass padding
+69 simple colors children
+80 withTitle colors title children
+91 compact colors children
+
+## src/Components/EmailPasswordForm.elm
+### Components.EmailPasswordForm
+24 view config
+166 inputStyles colors
+
+## src/Components/Header.elm
+### Components.Header
+23 view config
+73 pageHeader colors title subtitle
+83 sectionHeader colors title
+93 cardHeader colors title
+
+## src/Components/LoginModal.elm
+### Components.LoginModal
+26 view config
+127 oauthButtonWithIcon config label onClickMsg backgroundColor iconSrc
+
+## src/Components/Tab.elm
+### Components.Tab
+17 view config
+41 tabBar colors tabs
+
+## src/EndpointExample/Price.elm
+### EndpointExample.Price
+20 getPrice sessionId model headers json
+35 getPriceResult sessionId model headers json
+44 fetchEthPriceInZar
+87 fetchEthPrice
+108 fetchZarRate
+
+## src/Env.elm
+### Env
+16 modelKey
+24 slackApiToken
+29 slackChannel
+36 logSize
+45 auth0AppClientId
+50 auth0AppClientSecret
+55 auth0AppTenant
+62 sysAdminEmail
+72 mode
+
+## src/Frontend.elm
+### Frontend
+44 app
+60 websiteUpdate msg model
+73 subscriptions _
+81 init url key
+106 inits model route
+125 update msg model
+233 updateFromBackend msg model
+287 view model
+319 callbackForAuth0Auth model url key
+328 callbackForGoogleAuth model url key
+337 authCallbackCmd model url key
+354 initWithAuth url key
+372 updateEmailPasswordAuth authMsg model
+417 emptyEmailPasswordForm
+428 updateEmailPasswordForm msg model
+460 authUpdateFromBackend authToFrontendMsg model
+
+## src/LamderaRPC.elm
+### LamderaRPC
+28 resultWith statusCode body
+33 failWith statusCode stringBody
+48 bodyTypeToString body
+79 requestDecoder
+94 rawBody rawReq
+104 rawBodyDecoder
+121 process log rpcOut rawReq handler model
+183 asTask encoder decoder requestValue endpoint
+219 asTaskJson json endpoint
+240 asTaskString requestBody endpoint
+252 customResolver fn response
+277 handleEndpointBytes fn decoder encoder args model
+308 handleEndpoint fn args model
+317 handleEndpointJson fn args model
+343 handleEndpointJsonRaw fn args model
+369 handleEndpointString fn args model
+391 httpErrorToString err
+426 methodString method
+525 statusToInt code
+712 statusToString statusCode
+
+## src/Logger.elm
+### Logger
+124 init maxEntries
+142 addLog level message state
+153 addLogWithTime level message timestamp state
+177 updateTimestamp index timestamp state
+202 getRecent n state
+213 getSinceIndex minIndex state
+226 getSinceTimestamp minTimestamp state
+236 getRange fromIndex toIndex state
+245 toList state
+252 size state
+260 nextIndex state
+316 logInfo
+327 logWarn
+338 logError
+349 logDebug
+364 logWithCmd level message state
+385 logInfoWithCmd
+393 handleMsg msg state
+406 encodeLogEntry entry
+418 encodeLogEntries entries
+425 decodeLogEntry
+434 decodeLevelHelper str
+446 decodeLogEntries
+457 levelToString level
+475 levelFromString str
+
+## src/Pages/Admin.elm
+### Pages.Admin
+15 init model adminRoute
+29 view model colors
+50 viewNoAccess _ colors
+74 viewTabs model colors
+82 viewTab tab model colors label
+129 viewTabContent model colors
+142 viewDefaultTab _ colors
+153 viewLogsTab model colors params
+243 viewPagination colors params totalPages navigateTo
+291 viewLogEntry entry
+335 formatTimestamp millis
+353 viewLogin _ colors
+
+## src/Pages/Default.elm
+### Pages.Default
+12 init model
+17 view model colors
+
+## src/Pages/Examples.elm
+### Pages.Examples
+13 init model
+18 view model colors
+61 viewPortFeedback model colors
+
+## src/Pages/PageFrame.elm
+### Pages.PageFrame
+19 appName
+24 isAdminRoute route
+34 viewTabs model
+86 viewAccountControls model
+110 viewCurrentPage model
+139 viewNotFoundPage colors
+
+## src/Ports/Clipboard.elm
+### 
+16 copyToClipboard text
+21 copyResult toMsg
+33 resultDecoder
+
+## src/Ports/ConsoleLogger.elm
+### 
+16 log message
+21 logReceived toMsg
+
+## src/RPC.elm
+### RPC
+21 lamdera_handleEndpoints _ _ model
+27 starterEndpoints rawReq args model
+79 isAuthorized headers
+89 developmentModelKey
+97 getLogs _ model headers _
+109 getModel _ model request
+124 setModel _ currentModel request
+
+## src/Rights/Auth0.elm
+### Rights.Auth0
+14 renewSession _ _ model
+27 handleAuthSuccess backendModel sessionId clientId userInfo _ _ _
+43 logout sessionId _ model
+48 backendConfig model
+62 config
+76 customizeAuth0Method method
+
+## src/Rights/Permissions.elm
+### Rights.Permissions
+12 actionRoleMap msg
+45 canPerformAction user action
+59 sessionCanPerformAction model browserCookie action
+
+## src/Rights/Role.elm
+### Rights.Role
+7 roleToString role
+22 roleHasAccess userRole requiredRole
+
+## src/Rights/User.elm
+### Rights.User
+10 isSysAdmin user
+15 getUserRole user
+24 createUser userInfo initialPreferences
+32 insertUser email newUser model
+
+## src/Route.elm
+### Route
+10 defaultLogsParams
+18 parser
+29 logsQueryParser
+37 fromUrl url
+43 toString route
+62 logsParamsToQuery params
+
+## src/Supplemental.elm
+### Supplemental
+20 addProxy url
+29 responseStringToResult response
+48 handleHttpResponse decoder response
+67 responseToString response
+86 httpErrorToString error
+105 handleJsonResponse decoder response
+135 performNow msg
+140 getTime msg
+145 waitThenPerform ms msg
+156 at_ path decoder
+161 requiredAt_ path decoder
+166 optionalAt_ path valDecoder fallback decoder
+177 slackApiUrl
+182 sendSlackMessage token channel message
+217 formatFloat decimals value
+261 formatPrice currency price
+275 formatPercent percent
+291 formatPercentWithoutSign percent
+307 monthToString month
+347 monthToInt month
+387 formatDate time
+402 second
+407 minute
+412 hour
+417 day
+422 week
+
+## src/SupplementalRPC.elm
+### SupplementalRPC
+15 stringifyHttpRequest request
+44 redactSensitiveHeaders
+56 stringifyRPCResult result
+100 encodeHttpBody body
+122 encodeRPCCallAndResult args result
+
+## src/TestData.elm
+### TestData
+13 defaultUsers
+27 defaultEmailPasswordCredentials
+47 defaultSessions
+54 initializeTestData model
+
+## src/Theme.elm
+### Theme
+31 lightColors
+55 darkColors
+79 getColors isDarkMode
+92 primaryBg isDarkMode
+97 primaryText isDarkMode
+102 primaryBorder isDarkMode
+107 secondaryBg isDarkMode
+112 secondaryText isDarkMode
+117 accent isDarkMode
+122 buttonBg isDarkMode
+127 buttonText isDarkMode
+132 buttonHoverBg isDarkMode
+137 dangerBg isDarkMode
+142 dangerHoverBg isDarkMode
+147 headerBg isDarkMode
+152 headerBorder isDarkMode
+157 headerText isDarkMode
+162 activeTabText isDarkMode
+167 inactiveTabText isDarkMode
+
+## src/Types.elm
+### Types
+230 defaultPreferences
+
+## src/Website.elm
+### Website
+10 view _
+
